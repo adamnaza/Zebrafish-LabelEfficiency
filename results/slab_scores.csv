@@ -1,0 +1,141 @@
+experiment,density,fish,organ,overlap,true,pred
+main,D100,Fish1,Brain,17273178,17811100,18031517
+main,D100,Fish1,Heart,1000402,1208362,1046264
+main,D100,Fish1,Left eye,5752139,6582690,6591025
+main,D100,Fish1,Right eye,5755544,6666225,6453959
+main,D100,Fish1,Both eyes,12703611,13248915,13044984
+main,D100,Fish1,Left eye side error,505794,6582690,0
+main,D100,Fish1,Right eye side error,690134,6666225,0
+main,D100,Fish2,Brain,19535660,20154214,20151982
+main,D100,Fish2,Heart,1202090,1548442,1237947
+main,D100,Fish2,Left eye,5865887,7054911,6326638
+main,D100,Fish2,Right eye,7319777,7967595,8349982
+main,D100,Fish2,Both eyes,14401828,15022506,14676620
+main,D100,Fish2,Left eye side error,845838,7054911,0
+main,D100,Fish2,Right eye side error,370326,7967595,0
+main,D050,Fish1,Brain,17187649,17811100,18287429
+main,D050,Fish1,Heart,985634,1208362,1061702
+main,D050,Fish1,Left eye,2566065,6582690,3815003
+main,D050,Fish1,Right eye,5205957,6666225,8368093
+main,D050,Fish1,Both eyes,11891959,13248915,12183096
+main,D050,Fish1,Left eye side error,2970569,6582690,0
+main,D050,Fish1,Right eye side error,1149368,6666225,0
+main,D050,Fish2,Brain,19551125,20154214,20587230
+main,D050,Fish2,Heart,1199666,1548442,1219871
+main,D050,Fish2,Left eye,2515459,7054911,3639875
+main,D050,Fish2,Right eye,6408494,7967595,10222932
+main,D050,Fish2,Both eyes,13619950,15022506,13862807
+main,D050,Fish2,Left eye side error,3620673,7054911,0
+main,D050,Fish2,Right eye side error,1075324,7967595,0
+main,D025,Fish1,Brain,12536771,17811100,13711588
+main,D025,Fish1,Heart,623875,1208362,648459
+main,D025,Fish1,Left eye,1265760,6582690,1952523
+main,D025,Fish1,Right eye,3573457,6666225,6436389
+main,D025,Fish1,Both eyes,8191652,13248915,8388912
+main,D025,Fish1,Left eye side error,2715084,6582690,0
+main,D025,Fish1,Right eye side error,637351,6666225,0
+main,D025,Fish2,Brain,14223876,20154214,15675553
+main,D025,Fish2,Heart,810255,1548442,818316
+main,D025,Fish2,Left eye,1473051,7054911,2239383
+main,D025,Fish2,Right eye,4433250,7967595,7664641
+main,D025,Fish2,Both eyes,9746822,15022506,9904024
+main,D025,Fish2,Left eye side error,3107342,7054911,0
+main,D025,Fish2,Right eye side error,733179,7967595,0
+main,D010,Fish1,Brain,13987232,17811100,17829592
+main,D010,Fish1,Heart,248806,1208362,264962
+main,D010,Fish1,Left eye,1688193,6582690,2831709
+main,D010,Fish1,Right eye,2173639,6666225,3530121
+main,D010,Fish1,Both eyes,6117515,13248915,6361830
+main,D010,Fish1,Left eye side error,1224501,6582690,0
+main,D010,Fish1,Right eye side error,1031182,6666225,0
+main,D010,Fish2,Brain,16259083,20154214,20853640
+main,D010,Fish2,Heart,273660,1548442,277696
+main,D010,Fish2,Left eye,1667759,7054911,3039254
+main,D010,Fish2,Right eye,2832250,7967595,4187186
+main,D010,Fish2,Both eyes,7029367,15022506,7226440
+main,D010,Fish2,Left eye side error,1235759,7054911,0
+main,D010,Fish2,Right eye side error,1293599,7967595,0
+main,D005,Fish1,Brain,5847331,17811100,9359964
+main,D005,Fish1,Heart,114624,1208362,290823
+main,D005,Fish1,Left eye,765261,6582690,1304080
+main,D005,Fish1,Right eye,712188,6666225,1410219
+main,D005,Fish1,Both eyes,2645109,13248915,2714299
+main,D005,Fish1,Left eye side error,654718,6582690,0
+main,D005,Fish1,Right eye side error,512942,6666225,0
+main,D005,Fish2,Brain,7552910,20154214,11761213
+main,D005,Fish2,Heart,168608,1548442,442821
+main,D005,Fish2,Left eye,767830,7054911,1495525
+main,D005,Fish2,Right eye,968994,7967595,1539197
+main,D005,Fish2,Both eyes,2975914,15022506,3034722
+main,D005,Fish2,Left eye side error,536834,7054911,0
+main,D005,Fish2,Right eye side error,702256,7967595,0
+ablation,D100,Fish1,Brain,17306942,17811100,17796052
+ablation,D100,Fish1,Heart,1003258,1208362,1073036
+ablation,D100,Fish1,Left eye,4509709,6582690,6419358
+ablation,D100,Fish1,Right eye,4331432,6666225,6034857
+ablation,D100,Fish1,Both eyes,12190098,13248915,12454215
+ablation,D100,Fish1,Left eye side error,1580761,6582690,0
+ablation,D100,Fish1,Right eye side error,1768196,6666225,0
+ablation,D100,Fish2,Brain,19541743,20154214,20221655
+ablation,D100,Fish2,Heart,1201057,1548442,1210470
+ablation,D100,Fish2,Left eye,4826926,7054911,6517881
+ablation,D100,Fish2,Right eye,5649053,7967595,7436361
+ablation,D100,Fish2,Both eyes,13732110,15022506,13954242
+ablation,D100,Fish2,Left eye side error,1642346,7054911,0
+ablation,D100,Fish2,Right eye side error,1613785,7967595,0
+ablation,D050,Fish1,Brain,17196578,17811100,17592666
+ablation,D050,Fish1,Heart,994924,1208362,1075003
+ablation,D050,Fish1,Left eye,1925766,6582690,2586382
+ablation,D050,Fish1,Right eye,5850477,6666225,10193153
+ablation,D050,Fish1,Both eyes,12425378,13248915,12779535
+ablation,D050,Fish1,Left eye side error,4053089,6582690,0
+ablation,D050,Fish1,Right eye side error,596046,6666225,0
+ablation,D050,Fish2,Brain,19535052,20154214,20362603
+ablation,D050,Fish2,Heart,1161777,1548442,1170535
+ablation,D050,Fish2,Left eye,2230958,7054911,2963919
+ablation,D050,Fish2,Right eye,6903458,7967595,11280781
+ablation,D050,Fish2,Both eyes,13942194,15022506,14244700
+ablation,D050,Fish2,Left eye side error,4122668,7054911,0
+ablation,D050,Fish2,Right eye side error,685110,7967595,0
+ablation,D025,Fish1,Brain,12816945,17811100,13171466
+ablation,D025,Fish1,Heart,724594,1208362,776721
+ablation,D025,Fish1,Left eye,1399290,6582690,1939913
+ablation,D025,Fish1,Right eye,3865110,6666225,6740712
+ablation,D025,Fish1,Both eyes,8422191,13248915,8680625
+ablation,D025,Fish1,Left eye side error,2670990,6582690,0
+ablation,D025,Fish1,Right eye side error,486801,6666225,0
+ablation,D025,Fish2,Brain,14457318,20154214,15086468
+ablation,D025,Fish2,Heart,936181,1548442,960461
+ablation,D025,Fish2,Left eye,1734699,7054911,2231124
+ablation,D025,Fish2,Right eye,4861629,7967595,7990381
+ablation,D025,Fish2,Both eyes,10003771,15022506,10221505
+ablation,D025,Fish2,Left eye side error,2943998,7054911,0
+ablation,D025,Fish2,Right eye side error,463445,7967595,0
+ablation,D010,Fish1,Brain,13774896,17811100,18951478
+ablation,D010,Fish1,Heart,294539,1208362,2524512
+ablation,D010,Fish1,Left eye,1666519,6582690,3049097
+ablation,D010,Fish1,Right eye,2157859,6666225,3580399
+ablation,D010,Fish1,Both eyes,6357522,13248915,6629496
+ablation,D010,Fish1,Left eye side error,1318448,6582690,0
+ablation,D010,Fish1,Right eye side error,1214696,6666225,0
+ablation,D010,Fish2,Brain,15938959,20154214,21830157
+ablation,D010,Fish2,Heart,349599,1548442,4382146
+ablation,D010,Fish2,Left eye,1736280,7054911,3421621
+ablation,D010,Fish2,Right eye,2805454,7967595,4425826
+ablation,D010,Fish2,Both eyes,7525934,15022506,7847447
+ablation,D010,Fish2,Left eye side error,1511608,7054911,0
+ablation,D010,Fish2,Right eye side error,1472592,7967595,0
+ablation,D005,Fish1,Brain,5397510,17811100,8161494
+ablation,D005,Fish1,Heart,123941,1208362,216784
+ablation,D005,Fish1,Left eye,733936,6582690,1489845
+ablation,D005,Fish1,Right eye,745239,6666225,1206901
+ablation,D005,Fish1,Both eyes,2607526,13248915,2696746
+ablation,D005,Fish1,Left eye side error,416129,6582690,0
+ablation,D005,Fish1,Right eye side error,712222,6666225,0
+ablation,D005,Fish2,Brain,7106581,20154214,10659434
+ablation,D005,Fish2,Heart,192494,1548442,233826
+ablation,D005,Fish2,Left eye,654863,7054911,1653264
+ablation,D005,Fish2,Right eye,1034184,7967595,1647177
+ablation,D005,Fish2,Both eyes,3155562,15022506,3300441
+ablation,D005,Fish2,Left eye side error,514203,7054911,0
+ablation,D005,Fish2,Right eye side error,952312,7967595,0

@@ -1,0 +1,51 @@
+density,fish,organ,hd95_um,slabs_missed
+D100,Fish1,Brain,26.22,0
+D100,Fish1,Heart,32.79,0
+D100,Fish1,Left eye,16.76,0
+D100,Fish1,Right eye,21.73,0
+D100,Fish1,Both eyes,18.09,0
+D100,Fish2,Brain,13.44,0
+D100,Fish2,Heart,40.65,0
+D100,Fish2,Left eye,16.29,0
+D100,Fish2,Right eye,22.14,0
+D100,Fish2,Both eyes,20.08,0
+D050,Fish1,Brain,223.55,0
+D050,Fish1,Heart,28.87,0
+D050,Fish1,Left eye,11.01,0
+D050,Fish1,Right eye,25.23,0
+D050,Fish1,Both eyes,8.38,0
+D050,Fish2,Brain,222.07,0
+D050,Fish2,Heart,30.04,0
+D050,Fish2,Left eye,11.24,0
+D050,Fish2,Right eye,25.17,0
+D050,Fish2,Both eyes,8.29,0
+D025,Fish1,Brain,141.97,0
+D025,Fish1,Heart,32.98,0
+D025,Fish1,Left eye,16.08,0
+D025,Fish1,Right eye,17.5,0
+D025,Fish1,Both eyes,18.03,0
+D025,Fish2,Brain,110.82,0
+D025,Fish2,Heart,42.94,0
+D025,Fish2,Left eye,12.25,0
+D025,Fish2,Right eye,16.81,0
+D025,Fish2,Both eyes,16.45,0
+D010,Fish1,Brain,187.86,0
+D010,Fish1,Heart,35.54,0
+D010,Fish1,Left eye,14.02,0
+D010,Fish1,Right eye,14.23,0
+D010,Fish1,Both eyes,16.69,0
+D010,Fish2,Brain,195.14,0
+D010,Fish2,Heart,44.64,0
+D010,Fish2,Left eye,12.63,0
+D010,Fish2,Right eye,13.29,0
+D010,Fish2,Both eyes,15.51,0
+D005,Fish1,Brain,193.13,0
+D005,Fish1,Heart,179.12,0
+D005,Fish1,Left eye,10.21,0
+D005,Fish1,Right eye,17.96,0
+D005,Fish1,Both eyes,18.09,0
+D005,Fish2,Brain,198.02,0
+D005,Fish2,Heart,365.21,0
+D005,Fish2,Left eye,10.31,0
+D005,Fish2,Right eye,15.73,0
+D005,Fish2,Both eyes,16.68,0

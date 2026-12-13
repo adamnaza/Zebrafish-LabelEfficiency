@@ -1,0 +1,41 @@
+density,fish,organ,labelled_slices
+D100,Fish1,Brain,456
+D100,Fish1,Heart,109
+D100,Fish1,Left eye,231
+D100,Fish1,Right eye,256
+D050,Fish1,Brain,228
+D050,Fish1,Heart,54
+D050,Fish1,Left eye,116
+D050,Fish1,Right eye,128
+D025,Fish1,Brain,114
+D025,Fish1,Heart,27
+D025,Fish1,Left eye,58
+D025,Fish1,Right eye,64
+D010,Fish1,Brain,44
+D010,Fish1,Heart,11
+D010,Fish1,Left eye,22
+D010,Fish1,Right eye,25
+D005,Fish1,Brain,21
+D005,Fish1,Heart,5
+D005,Fish1,Left eye,11
+D005,Fish1,Right eye,12
+D100,Fish2,Brain,437
+D100,Fish2,Heart,111
+D100,Fish2,Left eye,250
+D100,Fish2,Right eye,223
+D050,Fish2,Brain,219
+D050,Fish2,Heart,56
+D050,Fish2,Left eye,125
+D050,Fish2,Right eye,111
+D025,Fish2,Brain,109
+D025,Fish2,Heart,28
+D025,Fish2,Left eye,62
+D025,Fish2,Right eye,55
+D010,Fish2,Brain,44
+D010,Fish2,Heart,10
+D010,Fish2,Left eye,26
+D010,Fish2,Right eye,23
+D005,Fish2,Brain,21
+D005,Fish2,Heart,5
+D005,Fish2,Left eye,12
+D005,Fish2,Right eye,11

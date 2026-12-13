@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Zebrafish-LabelEfficiency: code for the label-efficiency study of zebrafish micro-CT segmentation"
+authors:
+  - family-names: "Che Nazahatuhisamudin"
+    given-names: "Adam"
+    affiliation: "Penn State Harrisburg"
+license: MIT
+repository-code: "https://github.com/adamnaza/Zebrafish-LabelEfficiency"
+preferred-citation:
+  type: article
+  title: "How Many Slices to Annotate? Label Efficiency and a Slice-Position Artifact in Deep Learning Segmentation of Zebrafish Micro-CT"
+  authors:
+    - family-names: "Che Nazahatuhisamudin"
+      given-names: "Adam"
+    - family-names: "Reza"
+      given-names: "Sayed Mohsin"
+    - family-names: "Copper"
+      given-names: "Jean"
+    - family-names: "Ang"
+      given-names: "Khai Chung"
+  year: 2026
+  status: submitted

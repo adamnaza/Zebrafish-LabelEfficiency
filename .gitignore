@@ -1,0 +1,35 @@
+# Local settings
+.env
+
+# Data, nnU-Net files, models and predictions
+data/
+work/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+predictions/
+*.tif
+*.tiff
+*.nii
+*.nii.gz
+*.nrrd
+*.mrml
+*.pth
+*.zip
+
+# Outputs of the notebook
+outputs/
+logs/
+*.log
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
