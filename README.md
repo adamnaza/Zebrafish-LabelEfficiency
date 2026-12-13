@@ -1,7 +1,7 @@
 # Zebrafish-LabelEfficiency
 
 Code for the paper **"How Many Slices to Annotate? Label Efficiency and a Slice-Position Artifact in Deep Learning
-Segmentation of Zebrafish Micro-CT"** (submitted).
+Segmentation of Zebrafish Micro-CT"**.
 
 We train a 3D nnU-Net on two zebrafish micro-CT scans and keep the manual labels on only some of the training slices:
 every slice (100%), every 2nd (50%), every 4th (25%), every 10th (10%) or every 20th slice (5%). Each model is tested
