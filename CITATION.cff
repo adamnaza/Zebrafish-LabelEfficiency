@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below."
-title: "Zebrafish-LabelEfficiency: code for the label-efficiency study of zebrafish micro-CT segmentation"
+title: "Zebrafish-LabelEfficiency: code for the label-efficiency study of zebrafish micro-CT"
 authors:
   - family-names: "Che Nazahatuhisamudin"
     given-names: "Adam"
